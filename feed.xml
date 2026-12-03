@@ -6,7 +6,16 @@
     <description>Every Tuesday morning. One topic. Both sides. No bull.</description>
     <language>en-us</language>
     <atom:link href="https://readtheroom.news/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>The Frequency &#8212; Issue #34 | Power Down.</title>
+      <link>https://readtheroom.news/the-frequency/issue/34/</link>
+      <guid isPermaLink="true">https://readtheroom.news/the-frequency/issue/34/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Alabama Power asks for a $160 million rate cut, LaFayette moves to collect city debts from state tax refunds, a federal judge weighs the prison settlement, Opelika posts notice of a $97.3 million HL Mando project, and Chambers County lines up its holiday parades.</description>
+      <enclosure url="https://readtheroom.news/the-frequency/issue/34/header.png" length="0" type="image/png"/>
+    </item>
 
     <item>
       <title>Read the Room &#8212; Issue #35 | Ground Rules</title>

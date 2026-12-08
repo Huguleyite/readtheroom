@@ -327,9 +327,68 @@
     .footer-right { text-align: left; }
   }
 
+
+  /* Site menu */
+  .top-bar { height: 3px; background: #c8a96e; }
+
+  .site-nav { background: #1a1a18; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #252522; }
+  .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .nav-brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+  .nav-logo-img { height: 38px; width: 38px; object-fit: cover; border: 1px solid #2e2e2c; }
+  .nav-brand-text { display: flex; flex-direction: column; gap: 3px; }
+  .nav-brand-name { font-family: 'Playfair Display', Georgia, serif; font-size: 14px; font-weight: 700; color: #faf9f5; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1; }
+  .nav-brand-rule { height: 1px; background: #c8a96e; width: 100%; }
+  .nav-brand-tag { font-size: 8px; letter-spacing: 0.18em; text-transform: uppercase; color: #c8a96e; }
+  .nav-links { display: flex; align-items: center; }
+  .nav-sep { width: 1px; height: 14px; background: #2e2e2c; }
+  .nav-link { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #888880; text-decoration: none; padding: 0 20px; transition: color 0.2s; }
+  .nav-link:hover, .nav-link.active { color: #c8a96e; }
+  /* ── Nav dropdown ── */
+  .nav-item-dropdown { position: relative; display: flex; align-items: center; }
+  .nav-dropdown { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: #1a1a18; border: 1px solid #252522; border-top: 2px solid #c8a96e; min-width: 160px; z-index: 200; display: none; flex-direction: column; }
+  .nav-item-dropdown:hover .nav-dropdown { display: flex; }
+  .nav-dropdown-link { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #888880; text-decoration: none; padding: 12px 20px; border-bottom: 1px solid #252522; transition: color 0.15s; white-space: nowrap; }
+  .nav-dropdown-link:last-child { border-bottom: none; }
+  .nav-dropdown-link:hover { color: #c8a96e; }
+  .nav-caret { font-size: 8px; margin-left: 4px; color: #555550; }
+  .site-nav { font-family: 'DM Sans', Arial, sans-serif; font-weight: 300; line-height: normal; }
+  @media (max-width: 760px) { .nav-links { display: none; } .nav-inner { padding: 0 16px; } }
 </style>
 </head>
 <body>
+
+<div class="top-bar"></div>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <img src="/assets/img/logo.png" alt="Read the Room" class="nav-logo-img">
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">Read the Room</span>
+        <div class="nav-brand-rule"></div>
+        <span class="nav-brand-tag">Politics, explained without the spin.</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="/read-the-room/">Read the Room</a>
+      <div class="nav-sep"></div>
+      <div class="nav-item-dropdown">
+        <a class="nav-link active" href="/the-frequency/">The Frequency <span class="nav-caret">▾</span></a>
+        <div class="nav-dropdown">
+          <a class="nav-dropdown-link active" href="/the-frequency/">Issues</a>
+          <a class="nav-dropdown-link" href="/the-frequency/signals/">Signals</a>
+          <a class="nav-dropdown-link" href="/the-frequency/waves/">Waves</a>
+        </div>
+      </div>
+      <div class="nav-sep"></div>
+      <a class="nav-link" href="/returns/">Returns</a>
+      <div class="nav-sep"></div>
+      <a class="nav-link" href="/games/">Games</a>
+      <div class="nav-sep"></div>
+      <a class="nav-link" href="/about/">About</a>
+    </div>
+  </div>
+</nav>
 
 <div class="page">
 

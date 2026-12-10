@@ -6,7 +6,16 @@
     <description>Every Tuesday morning. One topic. Both sides. No bull.</description>
     <language>en-us</language>
     <atom:link href="https://readtheroom.news/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>The Frequency &#8212; Issue #35 | Coverage Area.</title>
+      <link>https://readtheroom.news/the-frequency/issue/35/</link>
+      <guid isPermaLink="true">https://readtheroom.news/the-frequency/issue/35/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <description>PEEHIP asks lawmakers for $223 million more, Opelika weighs a technology overlay that would allow data centers, Chambers County's unemployment rate stands at 3.0%, flu arrives early, and LaFayette's preservation board takes up a building that buyers want for a cosmetology school.</description>
+      <enclosure url="https://readtheroom.news/the-frequency/issue/35/header.png" length="0" type="image/png"/>
+    </item>
 
     <item>
       <title>Read the Room &#8212; Issue #36 | Common Use</title>
